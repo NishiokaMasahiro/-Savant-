@@ -39,8 +39,6 @@ python savant_generator.py --data input_employees.csv   --config config_employee
 ### 生成例(人事評価・営業職)
  
 ![生成例: 社員05のダッシュボード](dashboard_employees.png)
- 
-各バーのバブルが母集団内パーセンタイル、右側が実測値と母集団平均です。
 
 ---
 
