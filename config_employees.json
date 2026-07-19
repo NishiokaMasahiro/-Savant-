@@ -1,0 +1,43 @@
+{
+  "title_fields": [
+    "role"
+  ],
+  "metrics": [
+    {
+      "column": "sales",
+      "label": "売上(万円)",
+      "format": ",.0f"
+    },
+    {
+      "column": "new_clients",
+      "label": "新規顧客数",
+      "format": "d"
+    },
+    {
+      "column": "visits",
+      "label": "商談・訪問件数",
+      "format": "d"
+    },
+    {
+      "column": "proposals",
+      "label": "提案書作成数",
+      "format": "d"
+    },
+    {
+      "column": "csat",
+      "label": "顧客満足度",
+      "format": ".2f"
+    },
+    {
+      "column": "mentoring",
+      "label": "後輩支援・勉強会",
+      "format": "d"
+    },
+    {
+      "column": "overtime",
+      "label": "月平均残業時間",
+      "format": ".0f",
+      "higher_is_better": false
+    }
+  ]
+}
