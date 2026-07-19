@@ -36,6 +36,12 @@ python savant_generator.py --data input_employees.csv   --config config_employee
 | `out/percentiles.csv` | 全員 × 全指標のパーセンタイル一覧(Excel対応のUTF-8 BOM付き)。組織全体の俯瞰・並べ替え・他システムへの取り込み用 |
 | `out/summary.csv` | 全員の実測値+末尾に母集団平均・中央値の行を付加 |
 
+### 生成例(人事評価・営業職)
+ 
+![生成例: 社員05のダッシュボード](dashboard_employees.png)
+ 
+各バーのバブルが母集団内パーセンタイル、右側が実測値と母集団平均です。
+
 ---
 
 ## 3. 入力データの仕様
