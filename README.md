@@ -114,5 +114,5 @@ python savant_generator.py --data input_employees.csv   --config config_employee
 
 ---
 
-※ サンプルデータは乱数で生成した架空の人物・数値です。
+※ サンプルデータは架空の人物・数値です。
 
